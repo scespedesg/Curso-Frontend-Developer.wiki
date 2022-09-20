@@ -1,1 +1,1 @@
-Test
+El objetivo de este proyecto es documentar y conocer las bases de HTML y CSS, entender la anatomía de un documento HTML y usar adecuadamente las propiedades CSS con el fin de maquetar pantallas de manera correcta, eficiente y mantenible. 
